@@ -1,0 +1,28 @@
+# .NET build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Publish outputs
+**/wwwroot/**
+
+# Secret configs (use env vars or user secrets)
+appsettings.Development.json
+/.claude
+/.vs

@@ -1,0 +1,6 @@
+@twilio_HostAddress = http://localhost:5055
+
+GET {{twilio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
